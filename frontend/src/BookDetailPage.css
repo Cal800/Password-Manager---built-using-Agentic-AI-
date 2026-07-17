@@ -1,0 +1,447 @@
+.book-detail-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--white) 0%, var(--light-blue) 100%);
+}
+
+.book-detail-header {
+  background: var(--primary-blue);
+  padding: 20px 40px;
+  border-bottom: 1px solid var(--primary-blue);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(74, 144, 226, 0.2);
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.back-button {
+  background: transparent;
+  color: var(--white);
+  border: 2px solid var(--white);
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.back-button:hover {
+  background: var(--white);
+  color: var(--primary-blue);
+}
+
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo-text h1 {
+  color: var(--white);
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.logo-text p {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1rem;
+  margin: 0;
+}
+
+.logout-button {
+  background: var(--white);
+  color: var(--primary-blue);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.logout-button:hover {
+  background: var(--accent-blue);
+  color: var(--white);
+}
+
+.book-detail-content {
+  padding: 40px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.loading,
+.error {
+  text-align: center;
+  padding: 60px 20px;
+  font-size: 1.2rem;
+  color: var(--gray-medium);
+}
+
+.error {
+  color: var(--error);
+}
+
+.book-view {
+  background: var(--white);
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(74, 144, 226, 0.1);
+}
+
+.book-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #E1E5E9;
+}
+
+.book-header h2 {
+  color: var(--gray-dark);
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.book-icon {
+  flex-shrink: 0;
+}
+
+.book-details {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.password-section,
+.note-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.password-section label,
+.note-section label {
+  color: var(--gray-dark);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.password-input-group {
+  display: flex;
+  gap: 12px;
+}
+
+.password-display {
+  flex: 1;
+  padding: 12px 16px;
+  border: 2px solid #E1E5E9;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: var(--gray-light);
+  color: var(--gray-dark);
+  transition: all 0.3s ease;
+}
+
+.copy-button {
+  background: var(--primary-blue);
+  color: var(--white);
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.copy-button:hover:not(:disabled) {
+  background: var(--accent-blue);
+  transform: translateY(-1px);
+}
+
+.copy-button:disabled {
+  background: var(--gray-medium);
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.note-display {
+  padding: 12px 16px;
+  border: 2px solid #E1E5E9;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  resize: vertical;
+  min-height: 80px;
+  background: var(--gray-light);
+  color: var(--gray-dark);
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.book-meta {
+  text-align: right;
+  margin-top: 10px;
+}
+
+.book-meta small {
+  color: var(--gray-medium);
+  font-size: 0.8rem;
+}
+
+.book-actions {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  margin-top: 40px;
+  padding-top: 30px;
+  border-top: 1px solid #E1E5E9;
+}
+
+.delete-button,
+.edit-button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.delete-button {
+  background: var(--error);
+  color: var(--white);
+}
+
+.delete-button:hover {
+  background: #dc3545;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(220, 53, 69, 0.3);
+}
+
+.edit-button {
+  background: var(--white);
+  color: var(--primary-blue);
+  border: 2px solid var(--primary-blue);
+}
+
+.edit-button:hover {
+  background: var(--primary-blue);
+  color: var(--white);
+  transform: translateY(-2px);
+}
+
+.edit-book-form {
+  background: var(--white);
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(74, 144, 226, 0.1);
+}
+
+.edit-book-form h2 {
+  color: var(--gray-dark);
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  color: var(--gray-dark);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 12px 16px;
+  border: 2px solid #E1E5E9;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background: var(--white);
+  font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--primary-blue);
+  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.char-count {
+  text-align: right;
+  font-size: 0.8rem;
+  color: var(--gray-medium);
+  margin-top: 4px;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+.cancel-button,
+.create-button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cancel-button {
+  background: transparent;
+  color: var(--gray-medium);
+  border: 2px solid var(--gray-medium);
+}
+
+.cancel-button:hover {
+  background: var(--gray-medium);
+  color: var(--white);
+}
+
+.create-button {
+  background: var(--primary-blue);
+  color: var(--white);
+}
+
+.create-button:hover {
+  background: var(--accent-blue);
+  transform: translateY(-1px);
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.confirm-modal {
+  background: var(--white);
+  border-radius: 16px;
+  padding: 30px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.confirm-content h3 {
+  color: var(--gray-dark);
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.confirm-content p {
+  color: var(--gray-medium);
+  font-size: 1rem;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.warning-text {
+  color: var(--error) !important;
+  font-weight: 600;
+  margin-bottom: 20px !important;
+}
+
+.confirm-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+.confirm-delete-button {
+  background: var(--error);
+  color: var(--white);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.confirm-delete-button:hover {
+  background: #dc3545;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 768px) {
+  .book-detail-header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .header-left {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .book-detail-content {
+    padding: 20px;
+  }
+  
+  .book-header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+  
+  .book-actions {
+    flex-direction: column;
+  }
+  
+  .password-input-group {
+    flex-direction: column;
+  }
+  
+  .confirm-modal {
+    margin: 20px;
+    max-width: none;
+  }
+}
