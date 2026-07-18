@@ -1,6 +1,7 @@
 # Vault App
 
 A full-stack application with React frontend and Node.js/Express backend using SQLite database for managing vault items.
+**⚠️ Note: This complete projet was built using Agentic AI within a strict 2 hour time limit,that includes, Ideas, Debugging, Testing etc**
 
 ## Project Structure
 
